@@ -8,4 +8,5 @@ Microbat is a feedback-based debugger, which incorporates developers' feedback a
 
 ## Recommendation Stategy
 
-
+## Evaluation
+If you find some passed test case is reported as failed test case in eclipse, you can reset the build path of the project. For now, such phenomenon is highly likely cause by failure to find the corresponding test class.
