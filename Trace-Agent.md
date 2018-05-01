@@ -1,61 +1,66 @@
 ## Agent Options:<br/>
-**-precheck**<br/>
+
+**precheck**<br/>
 &emsp;&emsp;Run agent in precheck mode<br/>
 &emsp;&emsp;_default: false_<br/>
 
-**-launch_class**=_className_<br/>
+**launch_class**=_className_<br/>
 &emsp;&emsp;Run agent in precheck mode<br/>
 
-**-entry_point**=_className.[method_name|method_signature]_<br/>
+**entry_point**=_className.[method_name|method_signature]_<br/>
 &emsp;&emsp;The method at which the trace is started to build.<br/>
-&emsp;&emsp;_ex: -entry_point=com.sample.Foo.main([Ljava/lang/String;)V_<br/>
+&emsp;&emsp;_ex: entry_point=com.sample.Foo.main([Ljava/lang/String;)V_<br/>
 
-**-java_home**<br/>
+**java_home**<br/>
 &emsp;&emsp;Java home for jdk7 is required.<br/>
 
-****=__<br/>
-&emsp;&emsp;<br/>
+**class_path**=_classpath_<br/>
+&emsp;&emsp;Application classpath as a list of class directories, JAR files. Separate class path entries with the path_separator depends on Operating System: MacOs/Linux(:),Windows(;).   <br/>
+
+**working_dir**<br/>
+&emsp;&emsp;Project folder.<br/>
+
+**dump_file_path**<br/>
+&emsp;&emsp;The file path to store trace data.<br/>
+
+**tcp_port**<br/>
+&emsp;&emsp;If tcp_port is defined, agent will connect to TCP port at localhost. Trace data will be written to TCP connection.<br/>
+
+**includes**=_filterExpressions_<br/>
+&emsp;&emsp;The classes which are defined by filterExpressions will be included in instrumentation to collect variable runtime values.Separate expressions with the path_separator depends on Operating System: MacOs/Linux(:),Windows(;).<br/>
+&emsp;&emsp;_Supported filter expressions:_<br/>
+&emsp;&emsp;&emsp; _java.util.* : include all types and packages under java.util package_<br/>
+&emsp;&emsp;&emsp;  _java.util.*\ : include all types only under java.util package_<br/>
+&emsp;&emsp;&emsp;  _java.util.Arrays : include type Arrays only_<br/>
+&emsp;&emsp;&emsp;  _java.util.Arrays* : include type Arrays and its inner types_<br/>
+
+**excludes**=_filterExpressions_<br/>
+&emsp;&emsp;The classes which are defined by filterExpressions will be filtered when collecting trace.Separate expressions with the path_separator depends on Operating System: MacOs/Linux(:),Windows(;).<br/>
+&emsp;&emsp;_Supported filter expressions:_<br/>
+&emsp;&emsp;&emsp; _java.util.* : include all types and packages under java.util package_<br/>
+&emsp;&emsp;&emsp;  _java.util.*\ : include all types only under java.util package_<br/>
+&emsp;&emsp;&emsp;  _java.util.Arrays : include type Arrays only_<br/>
+&emsp;&emsp;&emsp;  _java.util.Arrays* : include type Arrays and its inner types_<br/>
+
+**includes_file**=_file_path_<br/>
+&emsp;&emsp;An alternative option for _includes=filterExpressions_. Filter expressions will be loaded from _file_path_. <br/>
+
+**excludes_file**=_file_path_<br/>
+&emsp;&emsp;An alternative option for _excludes=filterExpressions_. Filter expressions will be loaded from _file_path_. <br/>
+
+**varLayer**<br/>
+&emsp;&emsp;Specify the deepest layer of an object to collect variable values.<br/>
+
+**stepLimit**<br/>
+&emsp;&emsp;The max length of the trace to be collected. When the collected trace exceeds _stepLimit_, the agent will stop tracing. <br/>
+
+**expectedSteps**<br/>
+&emsp;&emsp;The agent will stop tracing when the trace size exceeds either _expectedSteps_ or _stepLimit _ . This option only affects in normal run mode _(precheck=false)_ <br/>
+
+**overlong_methods**=_methodFullNames_<br/>
+&emsp;&emsp;List of method <br/>
 &emsp;&emsp;__<br/>
 
-****=__<br/>
-&emsp;&emsp;<br/>
-&emsp;&emsp;__<br/>
-
-****=__<br/>
-&emsp;&emsp;<br/>
-&emsp;&emsp;__<br/>
-
-****=__<br/>
-&emsp;&emsp;<br/>
-&emsp;&emsp;__<br/>
-
-
-****=__<br/>
-&emsp;&emsp;<br/>
-&emsp;&emsp;__<br/>
-
-****=__<br/>
-&emsp;&emsp;<br/>
-&emsp;&emsp;__<br/>
-
-****=__<br/>
-&emsp;&emsp;<br/>
-&emsp;&emsp;__<br/>
-
--java_home
--class_path
--working_dir
--tcp_port
--dump_file_path
--includes
--excludes
--varLayer
--stepLimit
--expectedSteps
--log
--includes_file
--excludes_file
--overlong_methods
-
-
+**log**=_[debug|info|printProgress|error]_<br/>
+&emsp;&emsp;Options to print log. Separate log types with the path_separator depends on Operating System: MacOs/Linux(:),Windows(;)<br/>
 
