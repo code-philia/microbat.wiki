@@ -5,11 +5,12 @@
 &emsp;&emsp;_default: false_<br/>
 
 **launch_class**=_className_<br/>
-&emsp;&emsp;Run agent in precheck mode<br/>
+&emsp;&emsp;Test class which can be launched by junit. The agent will start tracing when _launch_class_ is executed.<br/>
 
-**entry_point**=_className.[method_name|method_signature]_<br/>
-&emsp;&emsp;The method at which the trace is started to build.<br/>
-&emsp;&emsp;_ex: entry_point=com.sample.Foo.main([Ljava/lang/String;)V_<br/>
+**entry_point**=_methodFullName_<br/>
+&emsp;&emsp;If launch_class is undefined, option entry_point is required. Entry_point is the method at which the trace is started to build.<br/>
+&emsp;&emsp;_[methodFullName]: className.[method_name|method_signature]<br/>
+&emsp;&emsp;ex: entry_point=com.sample.Foo.main([Ljava/lang/String;)V_<br/>
 
 **java_home**<br/>
 &emsp;&emsp;Java home for jdk7 is required.<br/>
