@@ -5,7 +5,7 @@
 &emsp;&emsp;_default: false_<br/>
 
 **launch_class**=_className_<br/>
-&emsp;&emsp;Test class which can be launched by junit. The agent will start tracing when _launch_class_ is executed.<br/>
+&emsp;&emsp;Test class that can be launched by junit. The agent will start tracing when _launch_class_ is executed.<br/>
 
 **entry_point**=_methodFullName_<br/>
 &emsp;&emsp;If launch_class is undefined, option entry_point is required. Entry_point is the method at which the trace is started to build.<br/>
