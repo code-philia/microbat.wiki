@@ -27,7 +27,7 @@
 &emsp;&emsp;If tcp_port is defined, agent will connect to TCP port at localhost. Trace data will be written to TCP connection.<br/>
 
 **includes**=_filterExpressions_<br/>
-&emsp;&emsp;The classes which are defined by filterExpressions will be included in instrumentation to collect variable runtime values.Separate expressions with the path_separator depends on Operating System: MacOs/Linux(:),Windows(;).<br/>
+&emsp;&emsp;The classes which are defined by filterExpressions will be included in instrumentation to collect variable runtime values.Separate expressions with the path_separator: MacOs/Linux(:),Windows(;).<br/>
 &emsp;&emsp;_Supported filter expressions:_<br/>
 &emsp;&emsp;&emsp; _java.util.* : include all types and packages under java.util package_<br/>
 &emsp;&emsp;&emsp;  _java.util.*\ : include all types only under java.util package_<br/>
@@ -35,7 +35,7 @@
 &emsp;&emsp;&emsp;  _java.util.Arrays* : include type Arrays and its inner types_<br/>
 
 **excludes**=_filterExpressions_<br/>
-&emsp;&emsp;The classes which are defined by filterExpressions will be filtered when collecting trace.Separate expressions with the path_separator depends on Operating System: MacOs/Linux(:),Windows(;).<br/>
+&emsp;&emsp;The classes which are defined by filterExpressions will be filtered when collecting trace.Separate expressions with the path_separator: MacOs/Linux(:),Windows(;).<br/>
 &emsp;&emsp;_Supported filter expressions:_<br/>
 &emsp;&emsp;&emsp; _java.util.* : include all types and packages under java.util package_<br/>
 &emsp;&emsp;&emsp;  _java.util.*\ : include all types only under java.util package_<br/>
@@ -58,9 +58,8 @@
 &emsp;&emsp;The agent will stop tracing when the trace size exceeds either _expectedSteps_ or _stepLimit _ . This option only affects in normal run mode _(precheck=false)_ <br/>
 
 **overlong_methods**=_methodFullNames_<br/>
-&emsp;&emsp;List of method <br/>
-&emsp;&emsp;__<br/>
+&emsp;&emsp;List of methods which will be over long after instrumentation. For these methods, some less important type of instructions will be discarded during instrumentation.<br/>
 
 **log**=_[debug|info|printProgress|error]_<br/>
-&emsp;&emsp;Options to print log. Separate log types with the path_separator depends on Operating System: MacOs/Linux(:),Windows(;)<br/>
+&emsp;&emsp;Options to print out log. Separate log types with the path_separator: MacOs/Linux(:),Windows(;)<br/>
 
