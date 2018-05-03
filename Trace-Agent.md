@@ -1,3 +1,7 @@
+### Trace Agent can be used by java command line with following agent option:<br/>
+-javaagent:[path to instrumentator.jar]=[option1]=[value1],[option2]=[value20;value21;value22]
+
+*: the separator (;) must be changed to (:) in MacOs/Linux.
 ## Agent Options:<br/>
 
 **precheck**<br/>
