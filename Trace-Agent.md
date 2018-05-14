@@ -58,9 +58,11 @@
 
 **stepLimit**<br/>
 &emsp;&emsp;The max length of the trace to be collected. When the collected trace exceeds _stepLimit_, the agent will stop tracing. <br/>
+&emsp;&emsp;_default: -1 (no limit)_<br/>
 
 **expectedSteps**<br/>
 &emsp;&emsp;The agent will stop tracing when the trace size exceeds either _expectedSteps_ or _stepLimit _ . This option only affects in normal run mode _(precheck=false)_ <br/>
+&emsp;&emsp;_default: -1 (no limit)_<br/>
 
 **overlong_methods**=_methodFullNames_<br/>
 &emsp;&emsp;List of methods which will be over long after instrumentation. For these methods, some less important type of instructions will be discarded during instrumentation.<br/>
