@@ -30,6 +30,7 @@
 
 **tcp_port**<br/>
 &emsp;&emsp;If tcp_port is defined, agent will connect to TCP port at localhost. Trace data will be written to TCP connection.<br/>
+&emsp;&emsp;_default: -1 (disable TCP option)_<br/>
 
 **includes**=_filterExpressions_<br/>
 &emsp;&emsp;The classes which are defined by filterExpressions will be included in instrumentation to collect variable runtime values.Separate expressions with the path_separator: MacOs/Linux(:),Windows(;).<br/>
@@ -55,6 +56,7 @@
 
 **varLayer**<br/>
 &emsp;&emsp;Specify the deepest layer of an object to collect variable values.<br/>
+&emsp;&emsp;_default: 2_<br/>
 
 **stepLimit**<br/>
 &emsp;&emsp;The max length of the trace to be collected. When the collected trace exceeds _stepLimit_, the agent will stop tracing. <br/>
