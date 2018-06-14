@@ -71,7 +71,9 @@
 
 **log**=_[debug|info|printProgress|error]_<br/>
 &emsp;&emsp;Options to print out log. Separate log types with the path_separator: MacOs/Linux(:),Windows(;).<br/>
-
+_error_: print out exception stack trace <br/>
+_debug_: print out useful debug info <br/>
+<br/>
 **require_method_split**<br/>
 &emsp;&emsp;Enable applying method splitting function on methods which bytecode exceeds JVM limit after instrumentation.<br/>
 &emsp;&emsp;_default: false_<br/>
