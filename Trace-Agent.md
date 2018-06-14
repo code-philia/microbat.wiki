@@ -5,8 +5,8 @@
 ## Agent Options:<br/>
 
 **precheck**<br/>
-&emsp;&emsp;Run agent in precheck mode<br/>
-&emsp;&emsp;_default: false_<br/>
+&emsp;&emsp;Run agent in precheck mode.<br/>
+&emsp;&emsp;_default: false._<br/>
 
 **launch_class**=_className_<br/>
 &emsp;&emsp;Test class that can be launched by junit. The agent will start tracing when _launch_class_ is executed.<br/>
@@ -30,7 +30,7 @@
 
 **tcp_port**<br/>
 &emsp;&emsp;If tcp_port is defined, agent will connect to TCP port at localhost. Trace data will be written to TCP connection.<br/>
-&emsp;&emsp;_default: -1 (disable TCP option)_<br/>
+&emsp;&emsp;_default: -1 (disable TCP option)._<br/>
 
 **includes**=_filterExpressions_<br/>
 &emsp;&emsp;The classes which are defined by filterExpressions will be included in instrumentation to collect variable runtime values.Separate expressions with the path_separator: MacOs/Linux(:),Windows(;).<br/>
@@ -43,10 +43,10 @@
 **excludes**=_filterExpressions_<br/>
 &emsp;&emsp;The classes which are defined by filterExpressions will be filtered when collecting trace.Separate expressions with the path_separator: MacOs/Linux(:),Windows(;).<br/>
 &emsp;&emsp;_Supported filter expressions:_<br/>
-&emsp;&emsp;&emsp; _java.util.* : include all types and packages under java.util package_<br/>
-&emsp;&emsp;&emsp;  _java.util.*\ : include all types only under java.util package_<br/>
-&emsp;&emsp;&emsp;  _java.util.Arrays : include type Arrays only_<br/>
-&emsp;&emsp;&emsp;  _java.util.Arrays* : include type Arrays and its inner types_<br/>
+&emsp;&emsp;&emsp; _java.util.* : include all types and packages under java.util package._<br/>
+&emsp;&emsp;&emsp;  _java.util.*\ : include all types only under java.util package._<br/>
+&emsp;&emsp;&emsp;  _java.util.Arrays : include type Arrays only._<br/>
+&emsp;&emsp;&emsp;  _java.util.Arrays* : include type Arrays and its inner types._<br/>
 
 **includes_file**=_file_path_<br/>
 &emsp;&emsp;An alternative option for _includes=filterExpressions_. Filter expressions will be loaded from _file_path_. <br/>
@@ -71,13 +71,13 @@
 
 **log**=_[debug|info|printProgress|error]_<br/>
 &emsp;&emsp;Options to print out log. Separate log types with the path_separator: MacOs/Linux(:),Windows(;).<br/>
-_error_: print out exception stack trace <br/>
-_debug_: print out useful debug info <br/>
+_error_: print out exception stack trace. <br/>
+_debug_: print out useful debug info. <br/>
 <br/>
 **require_method_split**<br/>
 &emsp;&emsp;Enable applying method splitting function on methods which bytecode exceeds JVM limit after instrumentation.<br/>
-&emsp;&emsp;_default: false_<br/>
+&emsp;&emsp;_default: false._<br/>
 
 **avoid_proxy_tostring**<br/>
 &emsp;&emspDurring tracing process, method toString of objects will be called when building variable value for each step, this might change the program execution. We provide option _avoid_proxy_tostring_ to notify agent not to call toString() method on a proxy object. <br/>
-&emsp;&emsp;_default: false_<br/>
+&emsp;&emsp;_default: false_.<br/>
