@@ -1,0 +1,2 @@
+# Goal
+Microbat is framework which can dynamically instrument Java bytecode to a target program so that we can keep track of its execution trace. Nevertheless, the instrumentation allows us to both observe and modifying the program runtime behavior. In this stage, we focus more on observing. In the long run, we will move on to modifying and optimizing the runtime execution performance. 
