@@ -12,7 +12,12 @@ The design for microbat_instrumentator is close to Observer (Inceptor) Pattern. 
 ![fig1](https://user-images.githubusercontent.com/7779337/75737478-60ae3900-5d32-11ea-94b3-36c5b242b35d.png)
 
 # Instrumentation Detail
-We provide three transformers in this project, i.e., Precheck Transformer (`microbat.instrumentation.precheck.PrecheckTransformer`), Trace Transformer (`microbat.instrumentation.instr.TraceTransformer`), and TestRunner Transformer (`microbat.instrumentation.instr.TestRunnerTranformer`). Prechecker transformer uses the most lightweight instrumentation to record sequential trace, Trace Transformer uses a "heavy gun" to collect detailed runtime behavior (including the runtime data dependency, method entry/exit event, etc.), while TestRunner Transformer is designed to record branch coverage information. Readers can check `doTransform()` method for more details. An example can be referred by checking `TraceInstrumenter.runMethodInstrumentation()` method.
+We provide three transformers in this project, i.e., 
+- Precheck Transformer (`microbat.instrumentation.precheck.PrecheckTransformer`), 
+- Trace Transformer (`microbat.instrumentation.instr.TraceTransformer`), and 
+- TestRunner Transformer (`microbat.instrumentation.instr.TestRunnerTranformer`). 
 
-Users can define their own events at `microbat.instrumentation.instr.TracerMethods`
+Prechecker transformer uses the most lightweight instrumentation to record sequential trace, Trace Transformer uses a "heavy gun" to collect detailed runtime behavior (including the runtime data dependency, method entry/exit event, etc.), while TestRunner Transformer is designed to record branch coverage information. Readers can check `doTransform()` method for more details. An example can be referred by checking `TraceInstrumenter.runMethodInstrumentation()` method.
+
+Users can define their own events (e.g., hit a line, read a variable, enter a method, etc.) at `microbat.instrumentation.instr.TracerMethods`
 
