@@ -2,7 +2,7 @@ In Microbat, we use the following ID naming convention to uniquely identity a va
 We use different ID naming convention for primitive and object variable.
 
 ## Object Variable
-Given an object `0`, JVM maintains a heap ID and programmers can get it by calling `System.identityHashCode(o)`.
+Given an object `o`, JVM maintains a heap ID and programmers can get it by calling `System.identityHashCode(o)`.
 Note that, a variable can be written multiple times. 
 Thus, the id of an object (non-primitive type) is its heap address + the order of trace node defining it, e.g., 100:33. 
 
