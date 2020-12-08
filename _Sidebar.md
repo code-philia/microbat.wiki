@@ -1,8 +1,12 @@
   * [Home](https://github.com/llmhyy/microbat/wiki)
   * [Compilation](https://github.com/llmhyy/microbat/wiki/Compile-Runtime-Agent)
   * [Features](https://github.com/llmhyy/microbat/wiki/Features)
-    * [Agent Configuration](https://github.com/llmhyy/microbat/wiki/Trace-Agent-Configuration)
-    * [Trace Variable](https://github.com/llmhyy/microbat/wiki/Trace-Variables)
+    * Agent
+      * [Agent Configuration](https://github.com/llmhyy/microbat/wiki/Trace-Agent-Configuration)
+      * [Trace Variable](https://github.com/llmhyy/microbat/wiki/Trace-Variables)
+    * Trace Travelling
+      * [Dynamic Slicing](https://github.com/llmhyy/microbat/wiki/Dynamic-Slicing)
+      * [Trace Representation](https://github.com/llmhyy/microbat/wiki/Trace-Representation)
   * Maintainance
     * [Instrumentation](https://github.com/llmhyy/microbat/wiki/Instrumentation)
     * [Debugging](https://github.com/llmhyy/microbat/wiki/Debugging)
