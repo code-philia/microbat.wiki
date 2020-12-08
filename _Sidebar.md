@@ -1,7 +1,8 @@
   * [Home](https://github.com/llmhyy/microbat/wiki)
   * [Compilation](https://github.com/llmhyy/microbat/wiki/Compile-Runtime-Agent)
   * [Features](https://github.com/llmhyy/microbat/wiki/Features)
-    * Trace Collection Agent
+    * [Trace Collection Agent](https://github.com/llmhyy/microbat/wiki/Agent)
+      * [Instrumentation](https://github.com/llmhyy/microbat/wiki/Instrumentation)
       * [Agent Configuration](https://github.com/llmhyy/microbat/wiki/Trace-Agent-Configuration)
       * [Trace Variable](https://github.com/llmhyy/microbat/wiki/Trace-Variables)
     * Trace Travelling
@@ -10,7 +11,6 @@
     * [User Feedback](https://github.com/llmhyy/microbat/wiki/User-Feedback)
     * [Concurrency View](https://github.com/llmhyy/microbat/wiki/Concurrency-View)
   * Maintainance
-    * [Instrumentation](https://github.com/llmhyy/microbat/wiki/Instrumentation)
     * [Debugging](https://github.com/llmhyy/microbat/wiki/Debugging)
     * [CI](https://github.com/llmhyy/microbat/wiki/Continuous-Integration)
   * Examples
