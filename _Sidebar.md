@@ -8,4 +8,5 @@
     * [Debugging](https://github.com/llmhyy/microbat/wiki/Debugging)
     * [CI](https://github.com/llmhyy/microbat/wiki/Continuous-Integration)
   * Examples
-    * [Examples](https://github.com/llmhyy/microbat/wiki/Examples)
+    * [Sequential Examples](https://github.com/llmhyy/microbat/wiki/Sequential-Program-Example)
+    * [Concurrent Examples](https://github.com/llmhyy/microbat/wiki/Concurrent-Program-Example)
