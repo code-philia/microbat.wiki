@@ -11,7 +11,7 @@
     * [User Feedback](https://github.com/llmhyy/microbat/wiki/User-Feedback)
     * [Concurrency View](https://github.com/llmhyy/microbat/wiki/Concurrency-View)
   * Maintainance
-    * [Debugging](https://github.com/llmhyy/microbat/wiki/Debugging)
+    * [Trace Debugging](https://github.com/llmhyy/microbat/wiki/Trace-Debugging)
     * [CI](https://github.com/llmhyy/microbat/wiki/Continuous-Integration)
   * Examples
     * [Sequential Examples](https://github.com/llmhyy/microbat/wiki/Sequential-Program-Example)
