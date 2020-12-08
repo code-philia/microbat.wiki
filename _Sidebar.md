@@ -7,6 +7,8 @@
     * Trace Travelling
       * [Dynamic Slicing](https://github.com/llmhyy/microbat/wiki/Dynamic-Slicing)
       * [Trace Representation](https://github.com/llmhyy/microbat/wiki/Trace-Representation)
+    * [User Feedback](https://github.com/llmhyy/microbat/wiki/User-Feedback)
+    * [Concurrency View](https://github.com/llmhyy/microbat/wiki/Concurrency-View)
   * Maintainance
     * [Instrumentation](https://github.com/llmhyy/microbat/wiki/Instrumentation)
     * [Debugging](https://github.com/llmhyy/microbat/wiki/Debugging)
