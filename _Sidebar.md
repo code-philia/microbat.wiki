@@ -1,7 +1,7 @@
   * [Home](https://github.com/llmhyy/microbat/wiki)
   * [Compilation](https://github.com/llmhyy/microbat/wiki/Compile-Runtime-Agent)
   * [Features](https://github.com/llmhyy/microbat/wiki/Features)
-    * Agent
+    * Trace Collection Agent
       * [Agent Configuration](https://github.com/llmhyy/microbat/wiki/Trace-Agent-Configuration)
       * [Trace Variable](https://github.com/llmhyy/microbat/wiki/Trace-Variables)
     * Trace Travelling
