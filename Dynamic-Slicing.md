@@ -1,1 +1,1 @@
-Dynamic Slicing
+Relevant class: `microbat.model.trace.Trace.findDataDominator(TraceNode checkingNode, VarValue readVar)`: find all the trace nodes dynamic data dependent by the given trace node `checkingNode`.
