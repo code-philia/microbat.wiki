@@ -10,8 +10,9 @@
       * [Trace Representation](https://github.com/llmhyy/microbat/wiki/Trace-Representation)
     * [User Feedback](https://github.com/llmhyy/microbat/wiki/User-Feedback)
     * [Run Sequential and Concurrent Program](https://github.com/llmhyy/microbat/wiki/Run-Sequential-and-Concurrent-Program)
-  * Maintainance
+  * Maintenance
     * [Support More Options in Microbat](https://github.com/llmhyy/microbat/wiki/Support-More-Options-in-Microbat)
+    * [How Trace Are Stored](https://github.com/llmhyy/microbat/wiki/How-Trace-Are-Storaged)
     * [Trace Debugging](https://github.com/llmhyy/microbat/wiki/Trace-Debugging)
     * [CI](https://github.com/llmhyy/microbat/wiki/Continuous-Integration)
   * Examples
