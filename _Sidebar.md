@@ -9,7 +9,7 @@
       * [Dynamic Slicing](https://github.com/llmhyy/microbat/wiki/Dynamic-Slicing)
       * [Trace Representation](https://github.com/llmhyy/microbat/wiki/Trace-Representation)
     * [User Feedback](https://github.com/llmhyy/microbat/wiki/User-Feedback)
-    * [Concurrency View](https://github.com/llmhyy/microbat/wiki/Concurrency-View)
+    * [Run Sequential and Concurrent Program](https://github.com/llmhyy/microbat/wiki/Run-Sequential-and-Concurrent-Program)
   * Maintainance
     * [Trace Debugging](https://github.com/llmhyy/microbat/wiki/Trace-Debugging)
     * [CI](https://github.com/llmhyy/microbat/wiki/Continuous-Integration)
