@@ -78,6 +78,9 @@ _debug_: print out useful debug info. <br/>
 &emsp;&emsp;Enable applying method splitting function on methods which bytecode exceeds JVM limit after instrumentation.<br/>
 &emsp;&emsp;_default: false._<br/>
 
+**trace_recorder**=_[FILE|SQLITE3|MYSQL]_<br/>
+&emsp;&emsp suggest which method to store the trace file. 
+
 **avoid_proxy_tostring**<br/>
 &emsp;&emspDurring tracing process, method toString of objects will be called when building variable value for each step, this might change the program execution. We provide option _avoid_proxy_tostring_ to notify agent not to call toString() method on a proxy object. <br/>
 &emsp;&emsp;_default: false_.<br/>
