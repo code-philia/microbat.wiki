@@ -1,0 +1,1 @@
+Some notes for developing and extending `microbat`.
