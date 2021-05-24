@@ -15,7 +15,7 @@
     * [How Trace Are Generated and Stored](https://github.com/llmhyy/microbat/wiki/How-Trace-Are-Generated-and-Stored)
     * [Trace Debugging](https://github.com/llmhyy/microbat/wiki/Trace-Debugging)
     * [CI](https://github.com/llmhyy/microbat/wiki/Continuous-Integration)
+    * [Dev Notes](/llmhyy/microbat/wiki/Dev-Notes)
   * Examples
     * [Sequential Examples](https://github.com/llmhyy/microbat/wiki/Sequential-Program-Example)
     * [Concurrent Examples](https://github.com/llmhyy/microbat/wiki/Concurrent-Program-Example)
-  * [Dev Notes](/llmhyy/microbat/wiki/Dev-Notes)
