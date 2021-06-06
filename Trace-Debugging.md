@@ -32,3 +32,9 @@ We click debugging, then the breakpoint in instrumentation code will be triggere
 
 ![Eclipse Debugging Configuration](https://github.com/llmhyy/microbat/blob/master/microbat/tutorials/eclipse-remote-debugging.png)
 
+## 2. UI Support for debugging
+We further support debugging Microbat instrumentator by clicking the "Run with debugging mode" in the preference.
+
+![Eclipse Debugging Configuration](https://github.com/llmhyy/microbat/blob/master/microbat/tutorials/eclipse-ui-debugging.png)
+
+When clicking the button, the breakpoints for Microbat instrumentator will be effective.
