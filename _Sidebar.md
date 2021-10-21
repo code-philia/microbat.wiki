@@ -10,6 +10,7 @@
       * [Trace Representation](https://github.com/llmhyy/microbat/wiki/Trace-Representation)
     * [User Feedback](https://github.com/llmhyy/microbat/wiki/User-Feedback)
     * [Run Sequential and Concurrent Program](https://github.com/llmhyy/microbat/wiki/Run-Sequential-and-Concurrent-Program)
+    * [Using Graph Database](https://github.com/llmhyy/microbat/wiki/Recording-Traces-with-Neo4j)
   * Maintenance
     * [Support More Options in Microbat](https://github.com/llmhyy/microbat/wiki/Support-More-Options-in-Microbat)
     * [How Trace Are Generated and Stored](https://github.com/llmhyy/microbat/wiki/How-Trace-Are-Generated-and-Stored)
