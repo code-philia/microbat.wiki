@@ -1,1 +1,2 @@
-## Debuggin On Belief Propagation
+## Belief Propagation
+
