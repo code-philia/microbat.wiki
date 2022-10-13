@@ -1,1 +1,0 @@
-Details about Belief Propagation
