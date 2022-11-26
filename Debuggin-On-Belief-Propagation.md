@@ -9,7 +9,7 @@ The following are the step by step guileline on how to debug using **Belief Prop
 
 2. Since our belief propagation is implemented using python, you need to start the python server.
   
-    1. Open `microbat\microbat\BP_Server\BP_Server.ipynb` using `Jupyter Notebook`
+    1. Open `microbat\microbat\Python_Server\BeliefPropagation_Server\BP_Server.ipynb` using `Jupyter Notebook`
     2. Run every cell in `BP_Server.ipynb`, make sure that the `startServer()` function is running:
     <p align="center":><img src="https://github.com/llmhyy/microbat/blob/auto-feedback/microbat/image/startServer.png" width=300></p>
 
