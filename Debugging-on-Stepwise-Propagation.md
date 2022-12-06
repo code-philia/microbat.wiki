@@ -45,7 +45,7 @@ The following are the step by step guileline on how to debug using **SPP**
 
 3. After selecting the input and output variable, you may click the gear button on toolbar to run the belief propagation:
 
-    <p align="center":><img src="https://github.com/llmhyy/microbat/blob/auto-feedback/microbat/image/bp.png" width=300></p>
+    <p align="center":><img src="https://github.com/llmhyy/microbat/blob/stepwiseProp/microbat/image/SPP.png" width=300></p>
 
 4. After a node is recommended, Microbat will jump to the node that SPP think is the most posible node to be the root cause. Please give the feedback accordingly:
     - `Correct`: If the node is correct, please check the `yes` button and click the `Baseline` button to submit the feedback.
