@@ -8,9 +8,11 @@ Currently, DebugPilot rely on computational cost and user feedback to infer the 
 
 The following is required to run DebugPilot:
 1. JAVA 17
-2. JAVA 8 (For target projecT)
+2. JAVA 8 (For target project)
 3. MAVEN
 
 More detials can be found in:
+
 UI: https://github.com/llmhyy/microbat/wiki/DebugPilot-UI
+
 Tutorial: https://github.com/llmhyy/microbat/wiki/Instrumentation
