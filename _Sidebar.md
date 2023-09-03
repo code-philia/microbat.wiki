@@ -20,3 +20,6 @@
   * Examples
     * [Sequential Examples](https://github.com/llmhyy/microbat/wiki/Sequential-Program-Example)
     * [Concurrent Examples](https://github.com/llmhyy/microbat/wiki/Concurrent-Program-Example)
+  * [DebugPilot](https://github.com/llmhyy/microbat/wiki/DebugPilot-Overview)
+    * [DebugPilot UI](https://github.com/llmhyy/microbat/wiki/DebugPilot-UI)
+    * [DebugPilot Debugging](https://github.com/llmhyy/microbat/wiki/Instrumentation)
