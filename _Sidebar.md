@@ -22,4 +22,4 @@
     * [Concurrent Examples](https://github.com/llmhyy/microbat/wiki/Concurrent-Program-Example)
   * [DebugPilot](https://github.com/llmhyy/microbat/wiki/DebugPilot-Overview)
     * [DebugPilot UI](https://github.com/llmhyy/microbat/wiki/DebugPilot-UI)
-    * [DebugPilot Debugging](https://github.com/llmhyy/microbat/wiki/Instrumentation)
+    * [DebugPilot Debugging](https://github.com/llmhyy/microbat/wiki/DebugPilot-Debugging)
