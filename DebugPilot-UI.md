@@ -72,7 +72,7 @@ It display all the read variable used and written variables defined in this step
 
 ### Control Dominator
 
-It display the control dominator of the target step
+It display the control dominator of the target step. Note that not all step have control dominator.
 
 <img src="https://github.com/llmhyy/microbat/assets/54923229/80b0fd07-d305-43a0-a2da-a33fe4384824"  width="600" >
 
@@ -99,17 +99,33 @@ For example, user can determine:
 | Wrong Variable | User can drag the target output variable into this table. It will display the selected variable with its type, name, and value. User can remove it by double clicking this variable |
 | Wrong Branch | It is a checkbox that indicate whether the output node should be executed or not. It is used to handle the case that output step is throwing exception, which should not be executed  |
 
-*Note*: When `Wrong Branch` button is checked, then the wrong variable should be empty
-*Note*: User are expected to fill this form before start running DebugPilot
+**Note**: When `Wrong Branch` button is checked, then the wrong variable should be empty
+
+**Note**: User are expected to fill this form before start running DebugPilot
 
 ### Avaliable Feedbacks
 
 <img src="https://github.com/llmhyy/microbat/assets/54923229/97daab01-55af-463b-80d8-0964bab0fc91"  width="600" >
+
 This table display all the avaliable feedback users can give for selected steps.
 
 Users can check the box of the corresponding feedback and then click the `Give Feedback` button to send the feedback.
 
-<img src="https://github.com/llmhyy/microbat/assets/54923229/97daab01-55af-463b-80d8-0964bab0fc91"  width="600" >
+| Terms | Meaning |
+|:------------: |:--------------|
+| Type | Type of the feedback. Detail can be found in the table below |
+| Variable | Display the name of target variable if needed |
+| Value | Display the value of the variable if needed |
+| Next Node | Trace node that user expected to check next if they select the corresponding feedback |
+| Description | Description of the feedback |
+
+| Feedback Type | Meaning |
+|:------------: |:--------------|
+| CORRECT | This step is correct, meaning that the read variables and the control dominator are correct |
+| WRONG PATH | This step should not be exected such that user cannot evaluate whether the variable is correct or not  |
+| WRONG VARIABLE | This step contain wrong read variable |
+| ROOT CAUSE | This step is the root cause of the bug |
+
 
 
 
