@@ -97,7 +97,7 @@ For example, user later find out that `DebugPilot` is already wrong at Path 2, u
 
 If you find out the root cause, please give a `Root Cause` feedback on that step, that will call an end to the debugging process
 
-## Step 6: Handling Omission Bug (Optinal)
+## Step 6: Handling Omission Bug (Optional)
 
 It is possible to have omission bug, which means the underlying root cause is code missing. In this case you may not find the root cause because it does not exist. When omission bug is encountered, `DebugPilot` will change to `Omission` mode.
 
