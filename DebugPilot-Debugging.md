@@ -69,6 +69,7 @@ User can follow that path to trace back step by step to investigate how the root
 User can debug the program by following the path step by step:
 
 1. If the given prediction is correct, you can go to the next step.
+
 2. If the given prediction is wrong, you can give your own feedback.
 
 DebugPilot is not perfect and it may give wrong predictions. Users may give their own feedback to `DebugPilot`. It can adapt the information to give a more accurate path. When you are following the path and find out that a wrong prediction is given, you may correct it by making your own feedback in `Avaliable Feedbacks` section in [DebugPilot Feedback View](https://github.com/llmhyy/microbat/wiki/DebugPilot-UI#program-output):
