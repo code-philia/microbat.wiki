@@ -1,6 +1,6 @@
 # DebugPilot Overview
 
-DebugPilot aim to locate the bug by back tracing through the data/control dependency. Given a failling test case and a program output, which assumed to be wrong, DebugPilot is able to proposed root cause and offer a dependency path guiding user to trace back to the root cause.
+DebugPilot aim to locate the bug by back tracing through the data/control dependency. Given a failling test case and a program output, which assumed to be wrong, DebugPilot is able to propose root cause and offer a dependency path guiding user to trace back to the root cause.
 
 Currently, DebugPilot rely on computational cost and user feedback to infer the root cause and path.
 
