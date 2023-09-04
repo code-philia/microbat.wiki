@@ -16,7 +16,7 @@ Display a list of trace node of the execution trace. One trace node correspond t
 
 <img src="https://github.com/llmhyy/microbat/assets/54923229/4bb4d4c5-8bce-4fae-8e0c-dbe3bf28ef0b"  width="300" >
 
-The label display contain the detial about the step in the following format:
+The label display contain the details about the step in the following format:
 ```
 [Node Order]. [Class Name] line: [Line Number] duration: [Execution Time]ms cost: [Computational Cost]
 ```
