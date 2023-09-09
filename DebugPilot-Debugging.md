@@ -16,7 +16,7 @@ By following the instructoin. You should know how to generate trace for target p
 
 ## Step 2: Specify Program Output
 
-`DebugPilot` take one failing tase case and the corresponding output, which assumed to be wrong, as input. While the execution trace of failing test case is generated in Step 1. User are required to provide the output of the program in this step.
+`DebugPilot` take one failing tase case and the corresponding output, which assumed to be wrong, as input. After the execution trace of failing test case is generated in Step 1, user are required to provide the output of the program in this step.
 
 First, user need to locate the **Output Node** of the Program. Output node mean the last executed step of the program and it usually contains the program output varaible or, in other case, throws exception. User need to determine which case it is.
 
