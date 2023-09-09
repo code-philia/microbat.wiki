@@ -117,7 +117,6 @@ Users can check the box of the corresponding feedback and then click the `Give F
 | Variable | Display the name of target variable if needed |
 | Value | Display the value of the variable if needed |
 | Next Node | Trace node that user expected to check next if they select the corresponding feedback |
-| Description | Description of the feedback |
 
 | Feedback Type | Meaning |
 |:------------: |:--------------|
