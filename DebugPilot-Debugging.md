@@ -64,7 +64,14 @@ After you have filling the form in `Program Output`, you may click the `Start De
 
 User can follow that path to trace back step by step to investigate how the root cause affect program behvior
 
-### Step 4: Correcting DebugPilot
+### Step 4: Exploration
+
+When using the path, you can find out what to explore by clicking the corresponding row in the avaliable feedbacks table
+<img src="https://github.com/llmhyy/microbat/assets/54923229/e5a78bd4-14b3-4df9-8119-5f5bdb2601b4"  width="600" >
+
+For example, if we click on the row telling that variable `numerator` is wrong, then you can go to the step where `numerator` is defined.
+
+### Step 5: Correcting DebugPilot
 
 User can debug the program by following the path step by step:
 
@@ -99,11 +106,11 @@ Feel free to explore different possibility of path by trying out different feedb
 
 For example, user later find out that `DebugPilot` is already wrong at Path 2, users are able to correct it anytime. So that don't be afraid that you give a wrong feedback.
 
-## Step 5: Find Out Root Cause
+## Step 6: Find Out Root Cause
 
 If you find out the root cause, please give a `Root Cause` feedback on that step, that will call an end to the debugging process
 
-## Step 6: Handling Omission Bug (Optional)
+## Step 7: Handling Omission Bug (Optional)
 
 It is possible to have omission bug, which means the underlying root cause is code missing. In this case you may not find the root cause because it does not exist. When omission bug is encountered, `DebugPilot` will change to `Omission` mode.
 
