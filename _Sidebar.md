@@ -21,6 +21,6 @@
     * [Sequential Examples](https://github.com/llmhyy/microbat/wiki/Sequential-Program-Example)
     * [Concurrent Examples](https://github.com/llmhyy/microbat/wiki/Concurrent-Program-Example)
   * [DebugPilot](https://github.com/llmhyy/microbat/wiki/DebugPilot-Overview)
-    * [DebugPilot Basic Knowledge] (https://github.com/llmhyy/microbat/wiki/Basic-Knowledge)
+    * [DebugPilot Basic Knowledge](https://github.com/llmhyy/microbat/wiki/Basic-Knowledge)
     * [DebugPilot UI](https://github.com/llmhyy/microbat/wiki/DebugPilot-UI)
     * [DebugPilot Debugging](https://github.com/llmhyy/microbat/wiki/DebugPilot-Debugging)
