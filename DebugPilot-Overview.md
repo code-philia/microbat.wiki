@@ -13,6 +13,8 @@ The following is required to run DebugPilot:
 
 More detials can be found in:
 
+Basic Knowledge: https://github.com/llmhyy/microbat/wiki/DebugPilot-Basic-Knowledge
+
 UI: https://github.com/llmhyy/microbat/wiki/DebugPilot-UI
 
 Tutorial: https://github.com/llmhyy/microbat/wiki/Instrumentation
