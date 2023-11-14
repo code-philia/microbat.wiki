@@ -2,17 +2,73 @@
 
 This page give a step-by-step tutorial how to run DebugPilot
 
+## Step 0 : Install `Eclipse`
+
+To begin, download [eclipse-committers](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2023-09/R/eclipse-committers-2023-09-R-win32-x86_64.zip).
+
 ## Step 1 : Set up `Microbat`
 
-Clone the `Microbat` and go to branch `stepwiseProp`:
-```
-git clone https://github.com/llmhyy/microbat.git
-cd microbat
-git checkout stepwiseProp
-```
-Set up `Microbat` following the instruction in [Microbat](https://github.com/llmhyy/microbat)
+1. Open Eclipse and import Microbat:
 
-By following the instructoin. You should know how to generate trace for target project
+   - Navigate to **File - Import - Git - Projects from Git - Clone URI**. 
+
+     <img src="img/microbat-1.png" width="400" />
+
+     <img src="img/microbat-2.png" width="400" />
+
+   - Copy `https://github.com/llmhyy/microbat.git` to the `URI` field. 
+
+     <img src="img/microbat-3.png" width="400" />
+
+   - Continue with the import process. 
+
+     <img src="img/microbat-4.png" width="400" />
+
+   - Switch to the branch `stepwiseProp`. 
+
+     <img src="img/microbat-5.png" width="400" />
+
+   - Proceed with the import until successful.
+
+2. Configure Microbat:
+
+   - Set up the Java path in **Windows - Preferences - Java - Installed JREs**. 
+
+     <img src="img/microbat-6.png" width="500" />
+
+   - In **Run - Run Configurations - Java Application - `Deploy Instrumentator to Eclipse junit_lib [LinYun]` - Environment**, change the `deploy_dir` value to the absolute path of your `eclipse\dropins\junit_lib\`. 
+
+     <img src="img/microbat-7.png" width="600" />
+
+   - Open `/microbat_instrumentator/src/test/java/microbat/tools/JarPackageTool.java` in the Project Explorer, right-click on the main entry function, and run as - java application. 
+
+     <img src="img/microbat-8.png" width="500" />
+
+      If successful, an `instrumentator.jar` is generated in your `eclipse\dropins\junit_lib\`, indicating a successful run.
+
+   - Download and extract files from https://github.com/llmhyy/tregression/tree/master/tregression/dependent_lib, excluding `instrumentator.jar`. Copy these files to your `eclipse\dropins\junit_lib\` path.
+
+   - Copy the generated `instrumentator.jar` to `/microbat/lib`. 
+
+     <img src="img/microbat-9.png" width="100" />
+
+3. Run Microbat:
+
+   - Right-click on Microbat in the Project Explorer - **Run as - Eclipse**. 
+
+     <img src="img/microbat-10.png" width="500" />
+
+     This Eclipse instance is referred to as the "child eclipse," while the original Eclipse is the "main eclipse."
+
+   - Add the project you want to use Microbat with in the child eclipse.
+
+   - In the child eclipse, navigate to **Windows - Preferences - Microbat Debugging**. Configure `target project` and `launch class` based on the file you want to debug. Adjust `java home path` to your Java path and apply the changes. 
+
+     <img src="img/microbat-11.png" width="500" />
+
+   - Click the icon above to start debugging. Successful execution will display the console and trace as shown below:
+
+     <img src="img/microbat-12.png" width="400" />
 
 ## Step 2: Specify Program Output
 
@@ -125,7 +181,6 @@ For example, trace node 12 is the control dominator of trace node 15, when user 
 You can always stop the debugging process by clicking stop button 
 ![stop_debug_pilot_button](https://github.com/llmhyy/microbat/assets/54923229/55911fd2-d9d5-4a9b-85eb-b23a42bfde43)
 on toolbar
-
 
 
 
